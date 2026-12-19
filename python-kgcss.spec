@@ -1,11 +1,11 @@
 Name:		python-kgcss
-Version:	1.4.1
+Version:	1.5.0
 Release:	1
 Summary:	CSS parser, object model and Selectors Level 4 matching
 License:	BSD-3-Clause
 Group:		Development/Python
 URL:		https://github.com/kovidgoyal/kgcss
-Source0:	https://files.pythonhosted.org/packages/50/ef/1eec50f4a27f86d47897cd68fe6c2edee7b7192625cc935c6a8c1f90a12f/kgcss-%{version}.tar.gz
+Source0:	https://files.pythonhosted.org/packages/d0/52/3c281c8b37348ecf4e8fe1d96f417a42a40b3bbff1226121cd5e177d0b4d/kgcss-%{version}.tar.gz
 
 BuildSystem:	python
 BuildRequires:	pkgconfig(python)
@@ -16,7 +16,7 @@ BuildRequires:	python%{pyver}dist(wheel)
 %description
 kgcss parses CSS, keeps a mutable object model, serializes it, and
 matches Selectors Level 4. The tokenizer and parser are a C99
-extension. Calibre 9.20 uses it instead of css-parser.
+extension. Calibre 9.21 uses it instead of css-parser.
 
 %check
 export PYTHONPATH=%{buildroot}%{python_sitearch}
